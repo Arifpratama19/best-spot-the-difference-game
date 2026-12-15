@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasar Senja — Spot the Difference</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='24' cy='32' r='17' fill='%23e8703a'/%3E%3Ccircle cx='42' cy='32' r='17' fill='none' stroke='%232ee66b' stroke-width='6'/%3E%3C/svg%3E">
+<meta name="description" content="Game cari perbedaan dua gambar bertema senja Indonesia: pasar malam, pelabuhan sampan Barelang, warung santan, pantai, bengkel kampung, dan taman kota. 6 level prosedural, hint, combo, dan bintang.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: radial-gradient(120% 120% at 50% 0%, #3a2a63 0%, #241a45 55%, #150f2e 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    overflow: hidden; user-select: none; -webkit-user-select: none;
+  }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas {
+    display: block; width: 100%; height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,214,165,.18);
+    cursor: pointer; touch-action: manipulation;
+  }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Pasar Senja, game spot the difference"></canvas>
+  <p class="sr">Cari semua perbedaan antara dua gambar. Klik perbedaan di panel mana pun. Tombol H untuk hint, P jeda, R ulangi, Esc menu.</p>
+</div>
+<script src="src/audio.js"></script>
+<script src="src/art.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
